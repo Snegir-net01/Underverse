@@ -1,0 +1,21 @@
+// 7. Отладочная информация (всегда поверх)
+string debugText = $"HP: {npc.life}/{maxHealth} |VisualHP: {visualHp}| KarmaBar: {karmaBar} | KarmaVal: {karmaValue}";
+
+Vector2 textSize = FontAssets.ItemStack.Value.MeasureString(debugText);
+Vector2 textPos = position - new Vector2(textSize.X / 2, height + 20);
+
+// Фон для текста
+Rectangle textBg = new Rectangle((int)(textPos.X - 5), (int)(textPos.Y - 2), (int)textSize.X + 10, (int)textSize.Y + 4);
+Main.spriteBatch.Draw(TextureAssets.MagicPixel.Value, textBg, Color.Black * 0.7f);
+
+// Сам текст
+ChatManager.DrawColorCodedStringWithShadow(
+    Main.spriteBatch,
+    FontAssets.ItemStack.Value,
+    debugText,
+    textPos,
+    Color.White,
+    0f,
+    Vector2.Zero,
+    Vector2.One
+);

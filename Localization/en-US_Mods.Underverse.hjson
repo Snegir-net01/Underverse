@@ -1,0 +1,33 @@
+Items: {
+	Bigbone: {
+		DisplayName: Bigbone
+		Tooltip: ""
+	}
+
+	simplebone: {
+		DisplayName: simplebone
+		Tooltip: ""
+	}
+
+	SmallGasterBlaster_Magic: {
+		DisplayName: Small Gaster Blaster_ Magic
+		Tooltip: ""
+	}
+
+	KarmaBullet: {
+		DisplayName: Karma Bullet
+		Tooltip: ""
+	}
+
+	DustKarmaBullet: {
+		DisplayName: Dust Karma Bullet
+		Tooltip: ""
+	}
+}
+
+Projectiles: {
+	GasterBlasterProjectile.DisplayName: Gaster Blaster Projectile
+	GasterLaser.DisplayName: Gaster Laser
+	KarmaBulletProj.DisplayName: Karma Bullet Proj
+	DustKarmaBulletProj.DisplayName: Dust Karma Bullet Proj
+}
