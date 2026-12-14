@@ -39,7 +39,7 @@ namespace Underverse.Content.Global
             float healthWidth = totalWidth * healthRatio;
             Rectangle yellowRect = new Rectangle((int)startX, (int)position.Y, (int)healthWidth, (int)height);
             Main.spriteBatch.Draw(TextureAssets.MagicPixel.Value, yellowRect, Color.Yellow);
-            //Я просто проверяю работу гитхаба
+            //Я просто проверяю работу гитхаба опять опять тестирую
             if (DebugState.Enabled)
             {
                 // 7. Отладочная информация (всегда поверх)
